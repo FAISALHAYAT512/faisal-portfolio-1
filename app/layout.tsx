@@ -9,37 +9,37 @@ import { Footer } from "../components/footer"
 
 export const metadata: Metadata = {
   title: {
-    default: "Asif Langrah — AI Automation Expert",
-    template: "%s — Asif Langrah",
+    default: "Faisal Hayat — AI Automation Expert",
+    template: "%s — Faisal Hayat",
   },
   description:
     "Professional AI automation expert specializing in RAG systems, intelligent agents, workflow automation, and e-commerce integrations. Transform your business with cutting-edge AI solutions.",
   keywords:
     "AI automation, RAG systems, chatbots, workflow automation, e-commerce automation, AI agents, Pakistan AI expert, machine learning, artificial intelligence, business automation, intelligent systems, AI consultant",
-  authors: [{ name: "Asif Langrah", url: "https://asiflangrah.com" }],
-  creator: "Asif Langrah",
-  publisher: "Asif Langrah",
+  authors: [{ name: "Faisal Hayat", url: "https://faisalhayath98gmail.com" }],
+  creator: "Faisal Hayat",
+  publisher: "Faisal Hayat",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://asiflangrah.com"),
+  metadataBase: new URL("https://faisalhayath98gmail.com"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Asif Langrah — AI Automation Expert",
+    title: "Faisal Hayat — AI Automation Expert",
     description:
       "Transform your business with cutting-edge AI automation solutions. Expert in RAG systems, intelligent agents, and workflow automation.",
-    url: "https://asiflangrah.com",
-    siteName: "Asif Langrah Portfolio",
+    url: "https://faisalhayath98gmail.com",
+    siteName: "Faisal hayat Portfolio",
     images: [
       {
-        url: "/asif-headshot.jpg",
+        url: "/faisal.jpg",
         width: 1200,
         height: 630,
-        alt: "Asif Langrah - AI Automation Expert",
+        alt: "faisal hayat - AI Automation Expert",
       },
     ],
     locale: "en_US",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     title: "Asif Langrah — AI Automation Expert",
     description: "Transform your business with cutting-edge AI automation solutions.",
     images: ["/asif-headshot.jpg"],
-    creator: "@asiflangrah",
+    creator: "faisalhayath98@",
   },
   robots: {
     index: true,
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   manifest: "/site.webmanifest",
   generator: "Next.js",
-  applicationName: "Asif Langrah Portfolio",
+  applicationName: "Faisal Hayat Portfolio",
   referrer: "origin-when-cross-origin",
   colorScheme: "dark light",
   themeColor: [
@@ -107,9 +107,9 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Person",
               name: "Asif Langrah",
-              url: "https://asiflangrah.com",
-              image: "https://asiflangrah.com/asif-headshot.jpg",
-              sameAs: ["https://linkedin.com/in/asiflangrah", "https://github.com/asiflangrah"],
+              url: "https://faisalhayat.com",
+              image: "https://faisalhayat.com/asif-headshot.jpg",
+              sameAs: ["https://linkedin.com/in/asiflangrah", "https://github.com/FAISALHAYAT512"],
               jobTitle: "AI Automation Expert",
               worksFor: {
                 "@type": "Organization",
@@ -127,8 +127,8 @@ export default function RootLayout({
                 "@type": "PostalAddress",
                 addressCountry: "Pakistan",
               },
-              email: "asif@asiflangrah.com",
-              telephone: "+923337414152",
+              email: "faisalhayath98@gmail.com",
+              telephone: "+923411094193",
             }),
           }}
         />

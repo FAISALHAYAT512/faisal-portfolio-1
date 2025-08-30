@@ -19,9 +19,9 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "About — Asif Langrah",
+  title: "About — Faisal Hayat",
   description:
-    "Learn about Asif Langrah, AI automation expert from Pakistan specializing in RAG systems, intelligent agents, and workflow automation.",
+    "Learn about Faisal hayat, AI automation expert from Pakistan specializing in RAG systems, intelligent agents, and workflow automation.",
 }
 
 const skills = [
@@ -104,7 +104,7 @@ export default function AboutPage() {
                 <h1 className="text-4xl md:text-5xl font-bold mb-6">
                   Hi, I'm{" "}
                   <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                    Asif Langrah
+                    Faisal Hayat
                   </span>
                 </h1>
                 <p className="text-xl text-muted-foreground mb-6 leading-relaxed">
@@ -119,7 +119,7 @@ export default function AboutPage() {
                     </Link>
                   </Button>
                   <Button size="lg" variant="outline" asChild>
-                    <Link href="/asif-langrah-resume.pdf" target="_blank">
+                    <Link href="/faisal.jpg" target="_blank">
                       <Download className="mr-2 h-4 w-4" />
                       Download Resume
                     </Link>
@@ -129,8 +129,8 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20">
                   <img
-                    src="/professional-headshot-of-asif-langrah--ai-automati.png"
-                    alt="Asif Langrah - AI Automation Expert"
+                    src="/faisal.jpg"
+                    alt="Faisal hayat - AI Automation Expert"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -275,13 +275,13 @@ export default function AboutPage() {
             {/* Social Links */}
             <div className="flex justify-center space-x-6">
               <Link
-                href="mailto:asif@asiflangrah.com"
+                href="mailto:faisalhayath98@gmail.com.com"
                 className="text-muted-foreground hover:text-primary transition-colors"
               >
                 <Mail className="w-6 h-6" />
               </Link>
               <Link
-                href="https://linkedin.com/in/asiflangrah"
+                href="https://linkedin.com/in/faisalhayath98"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-primary transition-colors"
@@ -289,7 +289,7 @@ export default function AboutPage() {
                 <Linkedin className="w-6 h-6" />
               </Link>
               <Link
-                href="https://github.com/asiflangrah"
+                href="https://github.com/FAISALHAYAT512"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-primary transition-colors"

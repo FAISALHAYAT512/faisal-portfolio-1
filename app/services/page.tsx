@@ -17,7 +17,7 @@ import {
 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Services — Asif Langrah",
+  title: "Services — Faisal Hayat",
   description:
     "Professional AI automation services including RAG systems, chatbots, workflow automation, and e-commerce integrations. Get expert AI solutions for your business.",
 }

@@ -259,7 +259,7 @@ export default function ContactPage() {
                       href="mailto:asif@asiflangrah.com"
                       className="text-muted-foreground hover:text-primary transition-colors"
                     >
-                      asif@asiflangrah.com
+                      faisalhayath98@gmail.com
                     </a>
                   </div>
                 </div>
@@ -267,8 +267,8 @@ export default function ContactPage() {
                   <Phone className="w-5 h-5 text-primary" />
                   <div>
                     <p className="font-medium">Phone</p>
-                    <a href="tel:+923337414152" className="text-muted-foreground hover:text-primary transition-colors">
-                      +92 333 741 4152
+                    <a href="tel:+923411094193" className="text-muted-foreground hover:text-primary transition-colors">
+                      +92 3411094193
                     </a>
                   </div>
                 </div>
@@ -297,7 +297,7 @@ export default function ContactPage() {
               <CardContent>
                 <div className="flex space-x-4">
                   <Link
-                    href="https://linkedin.com/in/asiflangrah"
+                    href="https://linkedin.com/in/faisalhayath98"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center w-12 h-12 bg-blue-100 dark:bg-blue-900/20 text-blue-600 rounded-lg hover:bg-blue-200 dark:hover:bg-blue-900/40 transition-colors"
@@ -305,7 +305,7 @@ export default function ContactPage() {
                     <Linkedin className="w-5 h-5" />
                   </Link>
                   <Link
-                    href="https://github.com/asiflangrah"
+                    href="https://github.com/FAISALHAYAT512"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center w-12 h-12 bg-gray-100 dark:bg-gray-900/20 text-gray-600 dark:text-gray-400 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-900/40 transition-colors"
@@ -335,7 +335,7 @@ export default function ContactPage() {
                   </Link>
                 </Button>
                 <Button variant="outline" size="sm" asChild className="w-full justify-start bg-transparent">
-                  <Link href="/asif-langrah-resume.pdf" target="_blank">
+                  <Link href="/faisal-hayat-resume.pdf" target="_blank">
                     <Calendar className="w-4 h-4 mr-2" />
                     Download Resume
                   </Link>

@@ -12,7 +12,7 @@ export function Footer() {
               <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-blue-600 to-purple-600 flex items-center justify-center">
                 <span className="text-white font-bold text-sm">AL</span>
               </div>
-              <span className="font-bold text-lg">Asif Langrah</span>
+              <span className="font-bold text-lg">Faisal Hayat</span>
             </div>
             <p className="text-sm text-muted-foreground">
               AI Automation Expert transforming businesses with cutting-edge solutions.
@@ -64,16 +64,16 @@ export function Footer() {
               <div className="flex items-center space-x-2 text-sm">
                 <Mail className="h-4 w-4" />
                 <a
-                  href="mailto:asif@asiflangrah.com"
+                  href="mailto:faisalhayath98@gmail.com"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >
-                  asif@asiflangrah.com
+                  faisalhayath98@gmail.com
                 </a>
               </div>
               <div className="flex items-center space-x-2 text-sm">
                 <Phone className="h-4 w-4" />
-                <a href="tel:+923001234567" className="text-muted-foreground hover:text-primary transition-colors">
-                  +92 300 123 4567
+                <a href="tel:+3152634512" className="text-muted-foreground hover:text-primary transition-colors">
+                  +92 315 263 4512
                 </a>
               </div>
             </div>
@@ -81,7 +81,7 @@ export function Footer() {
             {/* Social Links */}
             <div className="flex space-x-4">
               <a
-                href="https://linkedin.com/in/asiflangrah"
+                href="https://linkedin.com/in/faisalhayat"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-primary transition-colors"
@@ -89,7 +89,7 @@ export function Footer() {
                 <Linkedin className="h-5 w-5" />
               </a>
               <a
-                href="https://github.com/asiflangrah"
+                href="https://github.com/faisalhayat512"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-primary transition-colors"
@@ -101,7 +101,7 @@ export function Footer() {
         </div>
 
         <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Asif Langrah. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Faisal Hayat. All rights reserved.</p>
         </div>
       </div>
     </footer>
